@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adaptive Search Allocation"
+  short_description: "Allocate effort by decision value"
+  default_prompt: "Use $adaptive-search-allocation to identify useful alternatives, park low-value branches, and keep this run aligned with its objective."

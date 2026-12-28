@@ -1,4 +1,4 @@
-# Style & Taste Resolutions v3
+# Style & Taste Resolutions v4
 
 This document describes one optional editorial-gallery direction. It is a taste reference, not a universal brand book: adapt it to the audience, medium, and project requirements.
 
@@ -10,7 +10,7 @@ This document describes one optional editorial-gallery direction. It is a taste 
 - Core feeling and anti-taste
 - Timeless principles
 - Translation tokens
-- Medium guidance
+- Medium guidance (including interactive experiences, reading, and operation)
 - Image generation
 - Reference points
 - Worked critique example
@@ -241,6 +241,29 @@ Avoid:
 - Use one strong interaction idea instead of many weak flourishes.
 - On mobile, simplify the structure instead of shrinking a desktop composition.
 - Preserve the impression arc: calm surface first, deeper structure on interaction.
+
+### Experience, reading, and operation
+
+For an interactive product, distinguish the purpose of each surface before choosing its density and components.
+
+- **Experience:** orient the visitor through an idea rather than a tutorial wall. An editorial journey can use one substantial idea per screen, generous space, natural scrolling, and imagery with conceptual meaning. Avoid forced scroll snapping, automatic pacing, and repetitive Next buttons. Provide an obvious shortcut to the task.
+- **Reading:** lead with the significant finding or question; progressively reveal evidence, uncertainty, comparisons, and technical detail. A collapsed feature needs a recognizable label, location and route back.
+- **Operation:** prioritize actionable controls, current state, consequences and decision-critical feedback over decorative density. Place forecasts and validation near the decision. Use visible selected, disabled and committed states. Do not impose editorial whitespace on a time-sensitive cockpit.
+- **Shared language:** connect these modes with typography, color, motifs and consistent visual semantics, not identical cards. Returning users should get straight to work.
+
+Give prominent illustrations a job: identify an option, explain a relationship, orient a user or make a concept memorable. Use native labels and accessible controls for meaning and action. Distinguish decorative imagery from data-bearing marks.
+
+Compose artwork for the intended aspect ratio. Prefer proportional containment or a deliberate crop that preserves focal faces, symbolic objects, labels and landmarks. Never stretch art or indiscriminately crop all illustrations into the same banner.
+
+If the opening promises a discovery, pay it off through the user's action or a grounded finding. Hide the answer, not the doorway: optional revelations, spoilers and details need accessible entry points even after a shortcut. Do not invent a narrative payoff unsupported by product results.
+
+**Review the actual surface:** inspect entry, shortcut, meaningful task, result and optional reveal at representative desktop and narrow/mobile sizes. Verify that focal subjects survive crops, text is readable, controls work, and expected effort is realistic for a novice. Keep visual validation distinct from proof of domain correctness; report untested viewports or behaviors.
+
+### Worked interactive example
+
+An illustrated strategy simulation introduces its domain through short scrollable chapters before an optional practice turn. Illustrations distinguish scenarios and projects; a map shows actual committed resources, outlines planned additions, and keeps decorative scenery separate. The forecast appears next to the allocation controls. After a run, a chronicle and comparison chart explain a consequential choice using actual replay evidence. A clearly labeled optional epilogue pays off the opening question without spoiling play. Returning players can skip the prologue, and practice is untimed.
+
+If testers find the purpose unclear, show one concrete example earlier. If scrolling jerks or essential illustrated objects are clipped, restore natural scrolling and recomposition rather than adding controls or decoration. If novices cannot complete the timed exercise, adjust its duration or offer practice. These are usability checks, not claims that one aesthetic is universally superior.
 
 ### Decks, Diagrams, and Documents
 

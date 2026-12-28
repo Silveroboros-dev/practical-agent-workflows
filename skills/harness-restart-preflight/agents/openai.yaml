@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Restart Preflight"
+  short_description: "Check readiness before restarting an agent runtime"
+  default_prompt: "Use $harness-restart-preflight to check whether I can safely restart this agent harness, without changing anything."

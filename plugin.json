@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "practical-agent-workflows",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Practical skills for discovery, engineering judgment, delegation, evaluation, writing, design, and career preparation.",
   "license": "MIT",
   "keywords": [
@@ -17,7 +17,7 @@
       "interface": {
         "displayName": "Practical Agent Workflows",
         "shortDescription": "Better decisions, clearer work",
-        "longDescription": "Eighteen focused skills for practical discovery, engineering judgment, bounded delegation, evaluation governance, writing, design, and career preparation. Challenge unnecessary architecture, clarify domain terms, draft stakeholder questions, define work packets, coordinate repository changes, inspect evidence, and produce clear artifacts. Includes portable Markdown-to-HTML helpers and synthetic interview examples. Uses the tools and permissions already available in your host; no MCP server, app connection, or API key is bundled.",
+        "longDescription": "Twenty focused skills for practical discovery, engineering judgment, bounded delegation, evaluation governance, writing, design, and career preparation. Challenge unnecessary architecture, clarify domain terms, draft stakeholder questions, define work packets, coordinate repository changes, adapt long-running search, assess restart readiness, inspect evidence, and produce clear artifacts. Includes portable Markdown-to-HTML helpers and synthetic interview examples. Uses the tools and permissions already available in your host; no MCP server, app connection, or API key is bundled.",
         "category": "Productivity",
         "capabilities": [],
         "defaultPrompt": [
@@ -37,14 +37,16 @@
           "Review an evaluation design for evidence leakage, stale state, and unbounded external calls.",
           "Improve the attached technology article introduction while preserving its thesis and causal logic.",
           "Convert the supplied Markdown into readable dark and light HTML, preserving the source content.",
-          "Prepare an evidence-grounded architecture interview answer from these synthetic contribution notes."
+          "Prepare an evidence-grounded architecture interview answer from these synthetic contribution notes.",
+          "Review a long-running task that is producing redundant checks; preserve mandatory verification and park low-value branches.",
+          "Check restart readiness across all affected agent projects without stopping anything."
         ],
         "commerce": false,
         "commerce_description": "This skills-only package does not sell items, take orders, or process payments."
       },
       "publication": {
         "countries": [],
-        "release_notes": "Initial public candidate with eighteen portable skills, generic references and examples, a directory icon, and Markdown reading-artifact helpers."
+        "release_notes": "Twenty portable skills. Adds adaptive search allocation and harness restart preflight, and expands editorial visual design for interactive products; all skills are in English."
       }
     }
   },

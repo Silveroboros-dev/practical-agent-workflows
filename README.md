@@ -10,15 +10,25 @@ not require applying the whole collection.
 - “Turn this task into a bounded mission with evidence and stop conditions.”
 - “Draft stakeholder questions that will help us choose a migration approach.”
 - “Improve these agent instructions while preserving checks and permissions.”
+- “Check whether it is safe to restart my agent harness.”
+- “Detect when a long-running investigation is no longer moving the decision forward.”
 - “Convert this Markdown into readable dark and light HTML, then validate it.”
+
+## What is new in 0.2.0
+
+- `adaptive-search-allocation`: detect diminishing decision value, avoid premature narrowing, and park low-value branches without dropping required verification.
+- `harness-restart-preflight`: assess readiness before restarting or updating any agent harness. One day I discovered that I had lost a handful of local worktrees. That experience motivated this skill: a saved conversation is not proof that the corresponding work is preserved.
+- `editorial-visual-design`: distinguish the experience, reading, and operation surfaces of interactive products, with guidance on natural scrolling, meaningful illustrations, and progressive disclosure.
+
+These are practical workflows, not a claim of measured performance improvements.
 
 ## Included skills
 
 | Area | Skills |
 | --- | --- |
-| Discover and decide | `complexity-check`, `domain-modeling`, `to-questionnaire`, `piecemeal-growth` |
+| Discover and decide | `complexity-check`, `adaptive-search-allocation`, `domain-modeling`, `to-questionnaire`, `piecemeal-growth` |
 | Delegate and deliver | `delegation-contract`, `worker-allocation`, `parallel-agent-coordination`, `evidence-driven-development-cycle` |
-| Evaluate and diagnose | `eval-pipeline-governance`, `eval-ui-contract-builder`, `network-failure-diagnosis` |
+| Evaluate and diagnose | `eval-pipeline-governance`, `eval-ui-contract-builder`, `network-failure-diagnosis`, `harness-restart-preflight` |
 | Write, review, and design | `writing-for-agents`, `technical-writing`, `video-reasoning-review`, `editorial-visual-design`, `markdown-reading-artifacts` |
 | Prepare career evidence | `career-workspace`, `engineering-interview-coach` |
 
